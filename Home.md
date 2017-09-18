@@ -12,3 +12,5 @@ This plugin allows you to show the results of Cucumber tests within Jenkins. Lin
 
 Cucumber Slack Notifier Plugin
 A plugin to send a summarized cucumber report to a slack channel. Link: https://wiki.jenkins-ci.org/display/JENKINS/Cucumber+Slack+Notifier+Plugin
+
+https://wiki.jenkins.io/display/JENKINS/Cucumber+Reports+Plugin
