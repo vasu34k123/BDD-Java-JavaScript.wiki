@@ -1,6 +1,5 @@
-<properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-  </properties>
+<br>
+
 
   <dependencies>
   <dependency> 
@@ -33,11 +32,6 @@
    <scope>test</scope> 
 </dependency>
 
-
-
-
-
-
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
@@ -45,3 +39,4 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
+</br>
