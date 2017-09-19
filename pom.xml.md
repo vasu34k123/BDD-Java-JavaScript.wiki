@@ -1,4 +1,4 @@
-<pre>
+<p>
 
 
   <dependencies>
@@ -39,4 +39,4 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
-</pre>
+</p>
